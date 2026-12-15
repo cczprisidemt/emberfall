@@ -1,5 +1,7 @@
 # 灰烬灯塔 · Emberfall
 
+**▶ [Play online](https://cczprisidemt.github.io/emberfall/game/)** — runs in your browser, no install.
+
 A roguelike deckbuilder in vanilla JavaScript — no dependencies, no build step. Climb a 12-floor branching map, build a deck from 36 cards, and bring down the boss at the top of the lighthouse.
 
 ![Map](screenshots/2-map.jpg)
